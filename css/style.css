@@ -1,31 +1,53 @@
 @import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
-body{
+body {
     margin: 0;
     font-family: 'Raleway', sans-serif;
-    background-image:  linear-gradient(
+    background-image: linear-gradient(
             rgba(255, 255, 255, 0.35),
             rgba(255, 255, 255, 0.35)
-    ),url(../img/sergey-kotenev-2Mh6wWPJric-unsplash.jpg);
+    ), url(../img/sergey-kotenev-2Mh6wWPJric-unsplash.jpg);
     background-size: cover;
     background-position: center;
 
-
+}
+.h1{
+    text-align: center;
 }
 
-
-h1 {font-size: 100px;
+.header > h1 {font-size: 100px;
     font-family: "Covered By Your Grace", cursive;
     color: rgb(133, 116, 66);
     text-align: center;
 }
+.main > table{
+padding: 0;
+}
+
+.main td{
+   color: #230e00;
+    font-weight: 500;
+    padding: 0 10px;
+    text-align: justify;
+    text-indent: 32px;
+    line-height: 1.5;
+
+}
 h2 {
     font-family: Dansing Script, cursive;
     text-align: center;
+    padding-bottom: 10px;
+     background-color: #BCAAA466;
 
 
 }
 p{
     font-size: 16px;
   font-weight: bold;
+}
+.main td > a{
+    color: #493636;
+    font-weight: 600;
+    text-decoration: none;
+
 }
