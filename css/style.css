@@ -20,34 +20,34 @@ body {
     color: rgb(133, 116, 66);
     text-align: center;
 }
-.main > table{
-padding: 0;
-}
+/*.main > table{*/
+/*padding: 0;*/
+/*}*/
 
-.main td{
-   color: #230e00;
-    font-weight: 500;
-    padding: 0 10px;
-    text-align: justify;
-    text-indent: 32px;
-    line-height: 1.5;
+/*.main td{*/
+/*   color: #230e00;*/
+/*    font-weight: 500;*/
+/*    padding: 0 10px;*/
+/*    text-align: justify;*/
+/*    text-indent: 32px;*/
+/*    line-height: 1.5;*/
 
-}
-h2 {
-    font-family: Dansing Script, cursive;
-    text-align: center;
-    padding-bottom: 10px;
-     background-color: #BCAAA466;
+/*}*/
+/*h2 {*/
+/*    font-family: Dansing Script, cursive;*/
+/*    text-align: center;*/
+/*    padding-bottom: 10px;*/
+/*     background-color: #BCAAA466;*/
 
 
-}
-p{
-    font-size: 16px;
-  font-weight: bold;
-}
-.main td > a{
-    color: #493636;
-    font-weight: 600;
-    text-decoration: none;
+/*}*/
+/*p{*/
+/*    font-size: 16px;*/
+/*  font-weight: bold;*/
+/*}*/
+/*.main td > a{*/
+/*    color: #493636;*/
+/*    font-weight: 600;*/
+/*    text-decoration: none;*/
 
-}
+/*}*/
