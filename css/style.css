@@ -1,25 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
-
 body {
-    margin: 0;
-    font-family: 'Raleway', sans-serif;
-    background-image: linear-gradient(
-            rgba(255, 255, 255, 0.35),
-            rgba(255, 255, 255, 0.35)
-    ), url(../img/sergey-kotenev-2Mh6wWPJric-unsplash.jpg);
-    background-size: cover;
-    background-position: center;
+  margin: 0;
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
+    url(../img/sergey-kotenev-2Mh6wWPJric-unsplash.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+.main {
+  position: relative;
+  width: 1024px;
+  width: 1024px;
+  margin: 0 auto;
+}
+.left {
+  position: absolute;
+  width: 500px;
+  top: 0;
 
+  left: 0;
 }
-.h1{
-    text-align: center;
+.right {
+  position: absolute;
+  width: 500px;
+  top: 0;
+  right: 0;
 }
 
-.header > h1 {font-size: 100px;
-    font-family: "Covered By Your Grace", cursive;
-    color: rgb(133, 116, 66);
-    text-align: center;
+.header > h1 {
+  font-size: 100px;
+  font-family:
+    Dancing Script,
+    cursive;
+  color: rgb(133, 116, 66);
+  text-align: center;
 }
+h2 {
+  font-family:
+    Dancing Script,
+    cursive;
+  text-align: center;
+  padding-bottom: 10px;
+  background-color: #bcaaa466;
+}
+p {
+  font-weight: bold;
+}
+
 /*.main > table{*/
 /*padding: 0;*/
 /*}*/
@@ -38,7 +67,6 @@ body {
 /*    text-align: center;*/
 /*    padding-bottom: 10px;*/
 /*     background-color: #BCAAA466;*/
-
 
 /*}*/
 /*p{*/
