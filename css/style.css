@@ -1,6 +1,8 @@
-body {
+* {
   margin: 0;
-  min-height: 100vh;
+}
+body {
+  background-color: whitesmoke;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)),
     url(../img/sergey-kotenev-2Mh6wWPJric-unsplash.jpg);
@@ -9,24 +11,31 @@ body {
   background-position: center;
   background-attachment: fixed;
 }
-.main {
-  position: relative;
-  width: 1024px;
-  width: 1024px;
-  margin: 0 auto;
-}
-.left {
-  position: absolute;
-  width: 500px;
-  top: 0;
 
-  left: 0;
+.header {
+  bottom: 100px;
 }
-.right {
-  position: absolute;
-  width: 500px;
-  top: 0;
-  right: 0;
+.main row {
+  display: flex;
+  justify-content: space-between;
+  width: 95%;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 30px;
+}
+/*.left, .right {*/
+/*  flex: 1;*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  gap: 24px;*/
+/*}*/
+.left > div, .right > div {
+  border: 1px solid #e4bb97;
+  padding: 20px;
+  height: 250px;
+  overflow-y: auto;
+  background-color: rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
 }
 
 .header > h1 {
@@ -34,19 +43,34 @@ body {
   font-family:
     Dancing Script,
     cursive;
-  color: rgb(133, 116, 66);
-  text-align: center;
+  color: #2b1810bf;
+  /*text-align: center;*/
+  /*padding-top: 130px;*/
+  /*padding-bottom: 130px;*/
 }
 h2 {
   font-family:
     Dancing Script,
     cursive;
-  text-align: center;
-  padding-bottom: 10px;
+  /*text-align: center;*/
+  /*padding-bottom: 10px;*/
   background-color: #bcaaa466;
+  font-size: 28px;
 }
 p {
-  font-weight: bold;
+  font-weight: 500;
+  color: #2c1616;
+  font-size: 1.75em;
+  /*padding: 0 5px;*/
+  text-align: justify;
+  text-indent: 32px;
+  line-height: 1.5;
+}
+
+.main div > a {
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-decoration: none;
 }
 
 /*.main > table{*/
